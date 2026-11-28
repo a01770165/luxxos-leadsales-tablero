@@ -1,0 +1,55 @@
+{
+ "train_cortes": "2026-05-31 a 2026-08-31",
+ "train_n": 10021,
+ "train_eventos": 719,
+ "score_corte": "2026-09-30",
+ "score_n": 2201,
+ "sep_roc_auc": 0.7315625675986854,
+ "sep_pr_auc": 0.14799955714191182,
+ "sep_brier": 0.057242959371996784,
+ "sep_prevalencia": 0.0631531122217174,
+ "sep_prob_media": 0.06714862555628143,
+ "evidencia_total": {
+  "False": {
+   "bajas": 565,
+   "n": 11870,
+   "tasa": 0.04759898904802022
+  },
+  "True": {
+   "bajas": 239,
+   "n": 1252,
+   "tasa": 0.19089456869009586
+  }
+ },
+ "sep_diag": {
+  "eventos_sep": 139,
+  "n_sep": 2201,
+  "R01_flagged": 176,
+  "R01_eventos": 30,
+  "R01_tasa": 0.17045454545454544,
+  "topK_modelo_eventos": 30,
+  "topK_modelo_tasa": 0.17045454545454544,
+  "R02_flagged": 127,
+  "R02_eventos": 14
+ },
+ "estados": {
+  "NOT_APPLICABLE": 1707,
+  "ELIGIBLE": 276,
+  "REVIEW_REQUIRED": 207,
+  "ALREADY_IN_PROGRESS": 11
+ },
+ "reglas": {
+  "—": 1898,
+  "R-01": 176,
+  "R-02": 127
+ },
+ "mediana_mrr_elegibles": 134.815,
+ "plan_counts": {
+  "Basic": 855,
+  "Legacy": 697,
+  "Professional": 614,
+  "Advanced": 35
+ },
+ "mrr_cero": 48,
+ "kam_en_curso": 107
+}

@@ -1,0 +1,12 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap');
+body{font-family:'DM Sans',sans-serif;background:#FCFCFC;color:#202B37;margin:0}
+.wrap{max-width:1300px;margin:0 auto;padding:12px 24px 40px}
+.banner{background:#3E3FC1;color:#fff;padding:6px 14px;border-radius:10px;font-size:.85rem;margin-bottom:12px}
+h1,h2,h3{letter-spacing:-.02em;color:#202B37}
+.kpi .v{font-size:1.8rem;font-weight:700;color:#3438B5}.kpi .l{font-size:.8rem}.kpi .s{font-size:.72rem;color:#A9ACB0}
+.chip{display:inline-block;padding:2px 10px;border-radius:999px;font-size:.7rem;font-weight:500;text-transform:uppercase;margin-right:6px}
+.btn{background:#4E45E4;color:#fff;border:0;border-radius:10px;padding:8px 16px;font-family:inherit;cursor:pointer;margin-right:8px}
+.btn.sec{background:#fff;color:#3438B5;border:1px solid #CED2DA}
+.note{color:#A9ACB0;font-size:.78rem}.warn{background:#FFF1E6;color:#C2641A;padding:8px 12px;border-radius:10px;margin:8px 0}
+.ok{background:#E8F6EF;color:#348465;padding:8px 12px;border-radius:10px;margin:8px 0}
+.ctl{display:flex;gap:16px;align-items:end;margin-bottom:8px}.ctl>div{width:260px}
