@@ -1,8 +1,27 @@
-# Respuestas · Laboratorios 11 y 12 · Dash
+# Respuestas · Laboratorios 9 a 12
 
 Equipo 6 Luxxos · Proyecto LeadSales
 
 En lugar del archivo ventas.csv usamos los datos de nuestro proyecto integrador con LeadSales. El tablero muestra las cuentas con caída de uso como señal temprana de churn.
+
+## Laboratorio 9 · El experimento del contador
+
+**Predicción:** pensamos que al presionar el botón cinco veces el contador iba a llegar a 5.
+
+**¿Por qué el contador nunca pasa de 1?**
+Porque cada vez que presionamos el botón Streamlit vuelve a correr todo el archivo desde arriba. La línea contador = 0 se ejecuta otra vez y el valor se reinicia antes de sumar, entonces siempre se queda en 1.
+
+**¿Dónde tendría que guardarse el valor para que no se pierda?**
+En un lugar que no se borre cada vez que el script se vuelve a correr, como una memoria de la sesión que Streamlit guarde aparte de las variables normales. En nuestra app eso lo hacemos con st.session_state para recordar la cuenta elegida y la pantalla.
+
+## Laboratorio 10 · Medición del caché
+
+| | Primera carga | Al mover el filtro |
+|---|---|---|
+| Sin @st.cache_data | 3.50 s | 2.05 s |
+| Con @st.cache_data | 3.18 s | 0.04 s |
+
+**Conclusión:** sin caché la app tardaba lo mismo cada vez que movíamos un filtro porque volvía a leer los datos. Con caché solo la primera carga fue lenta y después respondió casi al instante, porque los datos ya estaban guardados.
 
 ## Laboratorio 11 · Bitácora de comparación
 
