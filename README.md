@@ -1,0 +1,1 @@
+# luxxos-leadsales-tablero
