@@ -1,0 +1,54 @@
+{
+ "corte": "2026-10-31",
+ "evidencia_total": {
+  "False": {
+   "bajas": 534,
+   "n": 11724,
+   "tasa": 0.045547594677584444
+  },
+  "True": {
+   "bajas": 237,
+   "n": 1245,
+   "tasa": 0.19036144578313252
+  }
+ },
+ "evidencia_periodo": "cortes de abril a septiembre de 2026; cuentas activas comparables mes contra mes",
+ "odds_ratio": [
+  4.825863733839163,
+  4.06926285320504,
+  5.723139943943698
+ ],
+ "modelo": {
+  "entrenamiento": "los cortes de mayo a julio",
+  "prueba": "agosto y septiembre",
+  "train_n": 7669,
+  "train_eventos": 568,
+  "test_n": 4553,
+  "test_eventos": 290,
+  "roc_auc": 0.7259922994167939,
+  "pr_auc": 0.15897625424434458,
+  "brier": 0.057195390293683035,
+  "prevalencia": 0.06369426751592357,
+  "matriz_umbral_10": [
+   [
+    3713,
+    550
+   ],
+   [
+    175,
+    115
+   ]
+  ]
+ },
+ "linea_base": {
+  "cuentas": 2201,
+  "bajas": 142,
+  "retencion_cuentas": 0.935483870967742,
+  "mrr_inicial": 358478.53,
+  "mrr_retenido": 328686.70999999996,
+  "mrr_con_aumentos": 337120.19,
+  "mrr_perdido": 21189.2,
+  "grr": 0.9168937118772494,
+  "nrr": 0.9404194722623973
+ }
+}
